@@ -3,10 +3,10 @@
 > **面向开发者的设计资源大全** —— 按开发场景分类，拿来即用
 
 [![GitHub stars](https://img.shields.io/github/stars/AIPMAndy/FreeDesign?style=social)](https://github.com/AIPMAndy/FreeDesign)
-[![Last Update](https://img.shields.io/badge/last%20update-2026--11--15-brightgreen)](https://github.com/AIPMAndy/FreeDesign)
+[![Last Update](https://img.shields.io/badge/last%20update-2026--11--22-brightgreen)](https://github.com/AIPMAndy/FreeDesign)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**最后更新**: 2026-11-15
+**最后更新**: 2026-11-22
 
 ---
 
@@ -144,6 +144,7 @@
 | 项目 | Stars | 说明 | 链接 |
 |------|-------|------|------|
 | **shadcn-ui/ui** 🔥⭐ | 123k+ | 复制粘贴组件，2026 默认底层已切换为 Base UI + Tailwind v4 | [查看](https://ui.shadcn.com) |
+| **coss ui** ⭐新 | — | Cal.com 使用的开源 React UI 组件库；Base UI + Tailwind CSS，支持复制源码并自行改造，适合 SaaS、AI 产品和后台 | [官网/组件预览](https://coss.com/ui) · [GitHub](https://github.com/cosscom/ui) |
 | **ant-design/ant-design** | 99k+ | 蚂蚁金服企业级 UI | [查看](https://ant.design) |
 | **mui/material-ui** | 99k+ | Google Material Design 实现 | [查看](https://mui.com) |
 | **chakra-ui/chakra-ui** | 40k+ | 简洁模块化，v3 基于 PandaCSS 零运行时 | [查看](https://chakra-ui.com) |
@@ -517,6 +518,7 @@
 | 公司 | 设计系统 | 组件库 | 链接 |
 |------|---------|--------|------|
 | **Ant Design** | 蚂蚁金服设计语言 | React/Vue | [查看](https://ant.design) |
+| **coss ui / Cal.com** ⭐新 | Base UI + Tailwind CSS 的可组合设计系统，提供可直接参考与改造的组件源码 | React | [组件文档](https://coss.com/ui/docs) · [GitHub](https://github.com/cosscom/ui) |
 | **Material Design** | Google 设计语言 | 多框架 | [查看](https://material.io) |
 | **Fluent UI** | 微软设计语言 | React | [查看](https://fluent2.microsoft.design) |
 | **Carbon Design** | IBM 设计语言 | React/Vue | [查看](https://carbondesignsystem.com) |
