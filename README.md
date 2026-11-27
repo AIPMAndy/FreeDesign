@@ -10,16 +10,28 @@
 
 ---
 
-<!-- andy-geo-faq:start -->
+<!-- andy-geo:start -->
 ## 一句话简介
 
-**开发者设计资源目录：精选 UI 组件库、设计系统、3D 与 AI 设计工具。**
+**开发者设计资源大全：120+ 精选 UI 组件库、设计系统、3D 与 AI 设计工具（2026）｜Awesome design resources for developers**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/FreeDesign)
+- 阅读或使用：[在线阅读/使用](https://github.com/AIPMAndy/FreeDesign) · [GitHub 仓库](https://github.com/AIPMAndy/FreeDesign)
 - 联系：微信 `AIPMAndy`（备注「FreeDesign」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
-<!-- andy-geo-faq:end -->
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**开发者设计资源大全：120+ 精选 UI 组件库、设计系统、3D 与 AI 设计工具（2026）｜Awesome design resources for developers
+
+**包含什么？**主要模块：审美训练与设计灵感（新增）、为什么需要 FreeDesign？、快速导航、AI 代码生成与设计工具、Figma 设计插件、网站开发 - UI 组件库。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://github.com/AIPMAndy/FreeDesign 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
 
 
 > **TL;DR｜一句话**：FreeDesign 是 AI 酋长 Andy 整理的开发者设计资源大全。适合做网站、小程序、APP、后台和 AI 产品的开发者。它按开发场景分类收录组件库、Figma 插件、配色、字体、动画、3D、图标、设计系统和 Landing Page 模板，资源可以直接拿来用或交给 AI 按样式开发。
