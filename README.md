@@ -382,6 +382,7 @@
 | **mrdoob/three.js** 🔥 | 115k+ | JavaScript 3D 库标准 | [查看](https://threejs.org) |
 | **pmndrs/react-three-fiber** ⭐ | 32k+ | Three.js React 渲染器 | [查看](https://docs.pmnd.rs/react-three-fiber) |
 | **Three.js Journey** | - | Three.js 最佳学习资源 | [查看](https://threejs-journey.com) |
+| **Mint Free 3D Models & Three.js Skills** | - | 8,500+ 免费 CC0 1.0 GLB 3D 模型库与开源 Three.js AI 编程技能（MIT） | [查看](https://mint.gg/free-3d-models) |
 
 ---
 
