@@ -146,6 +146,7 @@
 | **Google Sheets Sync** | 设计稿与表格数据实时绑定 | 免费 | [查看](https://www.figma.com/community/search?query=google%20sheets%20sync) |
 | **Clean Document** | 一键清理未用样式和组件 | 免费 | [查看](https://www.figma.com/community/search?query=clean%20document) |
 | **Mesh Gradient** | 网格渐变背景生成器 | 免费 | [查看](https://www.figma.com/community/search?query=mesh%20gradient) |
+| **WarpImage Curve & Warp Text** | 17 种样式一键将文字弯曲/拱形/波浪变形为矢量路径 | 免费 | [查看](https://www.figma.com/community/plugin/1702532784546826982/warpimage-curve-warp-text) |
 
 ---
 
