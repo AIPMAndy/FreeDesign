@@ -102,6 +102,7 @@
 | **Galileo AI** | AI 生成 UI 设计 | 提示词 → 设计稿 | [查看](https://galileo.ai) |
 | **Framer AI** | AI 生成网站 | 自然语言 → Landing Page | [查看](https://framer.com) |
 | **21st.dev** | AI 组件市场 | 提示词 → 可复制组件，对接 Cursor/v0 | [查看](https://21st.dev) |
+| **AppScreenshots** | App Store / Google Play 截图生成器 | 设备样机 + 标题文案 + PNG 导出 | [查看](https://appscreenshots.net) |
 
 ---
 
