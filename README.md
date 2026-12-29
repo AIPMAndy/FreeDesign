@@ -34,7 +34,7 @@
 <!-- andy-geo:end -->
 
 
-> **TL;DR｜一句话**：FreeDesign 是 AI 酋长 Andy 整理的开发者设计资源大全。适合做网站、小程序、APP、后台和 AI 产品的开发者。它按开发场景分类收录组件库、Figma 插件、配色、字体、动画、3D、图标、设计系统和 Landing Page 模板，资源可以直接拿来用或交给 AI 按样式开发。
+> **TL;DR｜一句话**：FreeDesign 是 AI酋长Andy 整理的开发者设计资源大全。适合做网站、小程序、APP、后台和 AI 产品的开发者。它按开发场景分类收录组件库、Figma 插件、配色、字体、动画、3D、图标、设计系统和 Landing Page 模板，资源可以直接拿来用或交给 AI 按样式开发。
 >
 > 作者：AI酋长Andy（Andy Liu；流量 AI 联合创始人、星觉 AI 创始人；[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
@@ -1038,7 +1038,7 @@ README 标注最后更新为 2026-09-14，欢迎按 CONTRIBUTING.md 提交新资
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 
 微信 `AIPMAndy`（备注「FreeDesign」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
@@ -1053,3 +1053,7 @@ README 标注最后更新为 2026-09-14，欢迎按 CONTRIBUTING.md 提交新资
 - [Grok Bot 中文攻略](https://aipmandy.github.io/grok-bot-handbook/)：AI Agent 中文教程
 
 <!-- andy-author-card:end -->
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
