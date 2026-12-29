@@ -102,6 +102,7 @@
 | **Galileo AI** | AI 生成 UI 设计 | 提示词 → 设计稿 | [查看](https://galileo.ai) |
 | **Framer AI** | AI 生成网站 | 自然语言 → Landing Page | [查看](https://framer.com) |
 | **21st.dev** | AI 组件市场 | 提示词 → 可复制组件，对接 Cursor/v0 | [查看](https://21st.dev) |
+| **Kite (kite.new)** | AI Agent 优先的设计工具 | Claude/Cursor/Codex 通过托管 MCP 直接绘制可编辑图层，团队同画布实时协作，可导出 HTML/React/Tailwind | [查看](https://kite.new) |
 
 ---
 
