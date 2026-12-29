@@ -240,6 +240,7 @@
 | **Palette Maker** | 从图片提取配色 | 上传图片自动提取 | [查看](https://palettemaker.com) |
 | **Huemint** | AI 机器学习配色 | AI 生成品牌配色 | [查看](https://huemint.com) |
 | **ColorSpace** | 渐变色生成器 | 3 色渐变、调色板 | [查看](https://mycolor.space) |
+| **cv.cm 对比度检查** | WCAG 对比度检查 | AA/AAA 判定，不达标时给出建议色 | [查看](https://cv.cm/zh-cn/contrast/) |
 
 ### 按行业分类的配色方案
 
